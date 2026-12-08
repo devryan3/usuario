@@ -1,6 +1,6 @@
-package _ryandev.com.aprendendospring.infrastructure.repository;
+package _ryandev.com.aprendendospring.ryandev.infrastructure.repository;
 
-import _ryandev.com.aprendendospring.infrastructure.entitys.Telefone;
+import _ryandev.com.aprendendospring.ryandev.infrastructure.entitys.Telefone;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

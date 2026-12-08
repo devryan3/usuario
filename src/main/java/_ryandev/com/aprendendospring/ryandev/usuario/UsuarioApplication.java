@@ -1,4 +1,4 @@
-package com.ryandev.gmail.com.usuario;
+package _ryandev.com.aprendendospring.ryandev.usuario;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -1,4 +1,4 @@
-package _ryandev.com.aprendendospring.infrastructure.security;
+package _ryandev.com.aprendendospring.ryandev.infrastructure.security;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

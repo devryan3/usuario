@@ -1,4 +1,4 @@
-package _ryandev.com.aprendendospring.infrastructure.entitys;
+package _ryandev.com.aprendendospring.ryandev.infrastructure.entitys;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
