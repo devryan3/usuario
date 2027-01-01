@@ -1,6 +1,7 @@
 package com.devryan34.usuario.infrastructure.repository;
 
-import _ryandev.com.aprendendospring.infrastructure.entitys.Endereco;
+
+import com.devryan34.usuario.infrastructure.entitys.Endereco;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
