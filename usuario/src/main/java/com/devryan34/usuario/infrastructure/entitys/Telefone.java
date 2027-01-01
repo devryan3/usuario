@@ -1,0 +1,24 @@
+package com.devryan34.usuario.infrastructure.entitys;
+
+import jakarta.persistence.*;
+import lombok.*;
+
+
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@Entity
+@Table(name = "telefone")
+@Builder
+public class Telefone {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    @Column(name = "numero", length = 9)
+    private String numero;
+    @Column(name = "ddd", length = 3)
+    private String ddd;
+
+}

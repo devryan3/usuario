@@ -1,0 +1,10 @@
+package com.devryan34.usuario.infrastructure.repository;
+
+
+import com.devryan34.usuario.infrastructure.entitys.Endereco;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface EnderecoRepository extends JpaRepository<Endereco, Long> {
+}
