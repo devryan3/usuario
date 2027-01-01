@@ -1,6 +1,7 @@
 package com.devryan34.usuario.infrastructure.repository;
 
-import _ryandev.com.aprendendospring.infrastructure.entitys.Telefone;
+
+import com.devryan34.usuario.infrastructure.entitys.Telefone;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
